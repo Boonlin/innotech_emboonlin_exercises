@@ -216,12 +216,11 @@ WHERE
    A.13
    D.6
 6. Please choose the correct answer for this logic below
-
-1. 12
-2. D
-3. C
-4. B
-5. D
+   1. 12
+   2. D
+   3. C
+   4. B
+   5. D
 
 
 
